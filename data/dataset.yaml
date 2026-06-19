@@ -1,0 +1,9 @@
+# YOLO dataset configuration
+path: data/samples
+train: images
+val: images
+
+names:
+  0: game_icon
+  1: menu_button
+  2: confirm_button

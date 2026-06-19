@@ -1,0 +1,195 @@
+{
+  "info": {
+    "description": "Sample icon dataset"
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "game_icon"
+    }
+  ],
+  "images": [
+    {
+      "id": 1,
+      "file_name": "sample_000.png",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "id": 2,
+      "file_name": "sample_001.png",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "id": 3,
+      "file_name": "sample_002.png",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "id": 4,
+      "file_name": "sample_003.png",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "id": 5,
+      "file_name": "sample_004.png",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "id": 6,
+      "file_name": "sample_005.png",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "id": 7,
+      "file_name": "sample_006.png",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "id": 8,
+      "file_name": "sample_007.png",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "id": 9,
+      "file_name": "sample_008.png",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "id": 10,
+      "file_name": "sample_009.png",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        100,
+        80,
+        64,
+        64
+      ],
+      "area": 4096
+    },
+    {
+      "id": 2,
+      "image_id": 2,
+      "category_id": 1,
+      "bbox": [
+        120,
+        85,
+        64,
+        64
+      ],
+      "area": 4096
+    },
+    {
+      "id": 3,
+      "image_id": 3,
+      "category_id": 1,
+      "bbox": [
+        140,
+        90,
+        64,
+        64
+      ],
+      "area": 4096
+    },
+    {
+      "id": 4,
+      "image_id": 4,
+      "category_id": 1,
+      "bbox": [
+        160,
+        95,
+        64,
+        64
+      ],
+      "area": 4096
+    },
+    {
+      "id": 5,
+      "image_id": 5,
+      "category_id": 1,
+      "bbox": [
+        180,
+        100,
+        64,
+        64
+      ],
+      "area": 4096
+    },
+    {
+      "id": 6,
+      "image_id": 6,
+      "category_id": 1,
+      "bbox": [
+        200,
+        105,
+        64,
+        64
+      ],
+      "area": 4096
+    },
+    {
+      "id": 7,
+      "image_id": 7,
+      "category_id": 1,
+      "bbox": [
+        220,
+        110,
+        64,
+        64
+      ],
+      "area": 4096
+    },
+    {
+      "id": 8,
+      "image_id": 8,
+      "category_id": 1,
+      "bbox": [
+        240,
+        115,
+        64,
+        64
+      ],
+      "area": 4096
+    },
+    {
+      "id": 9,
+      "image_id": 9,
+      "category_id": 1,
+      "bbox": [
+        260,
+        120,
+        64,
+        64
+      ],
+      "area": 4096
+    },
+    {
+      "id": 10,
+      "image_id": 10,
+      "category_id": 1,
+      "bbox": [
+        280,
+        125,
+        64,
+        64
+      ],
+      "area": 4096
+    }
+  ]
+}

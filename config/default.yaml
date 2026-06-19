@@ -1,0 +1,42 @@
+model:
+  name: yolov8n
+  input_size: 640
+  confidence_threshold: 0.75
+  iou_threshold: 0.45
+  classes:
+    - game_icon
+    - menu_button
+    - confirm_button
+
+capture:
+  fps_target: 15
+  monitor_index: 1
+  region: null  # [x, y, w, h] or null for full screen
+
+click:
+  enabled: false
+  cooldown_ms: 500
+  max_clicks_per_minute: 30
+  confidence_min: 0.75
+  duplicate_radius_px: 20
+
+safety:
+  emergency_stop_key: f12
+  max_consecutive_failures: 3
+  rollback_on_low_confidence: true
+  pause_after_misclick_ms: 2000
+
+server:
+  host: "0.0.0.0"
+  port: 8000
+  ws_push_interval_ms: 100
+
+training:
+  epochs: 50
+  batch_size: 16
+  lr: 0.001
+  augment:
+    hflip: true
+    rotation_deg: 15
+    scale_range: [0.8, 1.2]
+    brightness: 0.2
